@@ -1,0 +1,9 @@
+2026-05-13 12:11:46,446 - INFO - Environment Setup Complete. System Initialized.
+2026-05-13 12:11:46,785 - INFO - Dataset loaded. Shape: (66, 26)
+2026-05-13 12:12:11,425 - INFO - Model RandomForest trained. R2: 0.7428, RMSE: 0.6258
+2026-05-13 12:12:18,538 - INFO - Model XGBoost trained. R2: 0.7284, RMSE: 0.6430
+2026-05-13 12:12:25,465 - INFO - Model LightGBM trained. R2: 0.3618, RMSE: 0.9857
+2026-05-13 12:12:38,059 - INFO - Model CatBoost trained. R2: 0.6940, RMSE: 0.6826
+2026-05-13 12:12:38,620 - INFO - Model SVR trained. R2: -0.0325, RMSE: 1.2538
+2026-05-13 12:12:42,539 - INFO - Model GradientBoosting trained. R2: 0.7030, RMSE: 0.6724
+2026-05-13 12:12:48,709 - INFO - Model ExtraTrees trained. R2: 0.6797, RMSE: 0.6983

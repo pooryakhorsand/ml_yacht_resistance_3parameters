@@ -1,0 +1,30 @@
+2026-05-13 12:30:01,236 [INFO] Workspace successfully initialized.
+2026-05-13 12:30:01,237 [INFO] Loading data from: data\side_force_Data.xlsx
+2026-05-13 12:30:01,652 [INFO] Original shape: (88, 26)
+2026-05-13 12:30:01,819 [INFO] Shape after outlier removal: (85, 10)
+2026-05-13 12:30:01,819 [INFO] Starting Advanced EDA Phase...
+2026-05-13 12:30:03,031 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-13 12:30:03,039 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-13 12:30:15,639 [INFO] EDA visualizations saved successfully.
+2026-05-13 12:30:15,642 [INFO] Partitioning: 68 Train, 17 Test samples.
+2026-05-13 12:30:15,642 [INFO] Initiating Grid Search Optimization Engine...
+2026-05-13 12:30:15,642 [INFO] Optimizing: Random_Forest
+2026-05-13 12:30:35,155 [INFO] Random_Forest Completed. R2: 0.959685
+2026-05-13 12:30:35,155 [INFO] Optimizing: XGBoost
+2026-05-13 12:30:40,846 [INFO] XGBoost Completed. R2: 0.972833
+2026-05-13 12:30:40,847 [INFO] Optimizing: LightGBM
+2026-05-13 12:30:46,424 [INFO] LightGBM Completed. R2: 0.778914
+2026-05-13 12:30:46,424 [INFO] Optimizing: CatBoost
+2026-05-13 12:30:58,397 [INFO] CatBoost Completed. R2: 0.966045
+2026-05-13 12:30:58,397 [INFO] Optimizing: SVR_RBF
+2026-05-13 12:30:58,866 [INFO] SVR_RBF Completed. R2: 0.844165
+2026-05-13 12:30:58,866 [INFO] Optimizing: AdaBoost
+2026-05-13 12:31:03,481 [INFO] AdaBoost Completed. R2: 0.954245
+2026-05-13 12:31:03,482 [INFO] Starting Final Diagnostic Evaluation...
+2026-05-13 12:31:04,315 [INFO] Best Model Identified: XGBoost
+2026-05-13 12:31:05,665 [INFO] Generating Industry Benchmarking Plot...
+2026-05-13 12:31:06,595 [INFO] ============================================================
+2026-05-13 12:31:06,596 [INFO] SIDE FORCE PREDICTION SESSION SUMMARY
+2026-05-13 12:31:06,596 [INFO] ============================================================
+2026-05-13 12:31:06,600 [INFO] Top Performer: XGBoost
+2026-05-13 12:31:06,601 [INFO] Holdout Error (RMSE): 4.264187

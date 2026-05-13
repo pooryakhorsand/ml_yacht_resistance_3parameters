@@ -1,0 +1,6 @@
+Model,RMSE,R2,MAE,Best_Params
+XGBoost,0.8743876994339527,0.9969313890432863,0.4314974052797274,"{'learning_rate': 0.1, 'max_depth': 4, 'n_estimators': 500, 'subsample': 0.8}"
+LightGBM,2.208297131806727,0.9804273887990349,0.8260188226783691,"{'learning_rate': 0.05, 'n_estimators': 300, 'num_leaves': 20}"
+CatBoost,0.8717339858268198,0.9969499868748316,0.47238059231115354,"{'depth': 4, 'iterations': 500, 'l2_leaf_reg': 1}"
+RandomForest,1.5522625037188398,0.9903291624947111,0.782321205852033,"{'max_depth': 10, 'max_features': 'sqrt', 'n_estimators': 200}"
+SVM_Standardized,6.877857902577788,0.8101370823684765,3.6806578076886605,"{'svr__C': 100, 'svr__epsilon': 0.1, 'svr__kernel': 'rbf'}"

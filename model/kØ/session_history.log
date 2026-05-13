@@ -1,0 +1,12 @@
+2026-05-13 12:21:18,897 [INFO] Workspace initialization complete.
+2026-05-13 12:21:18,898 [INFO] Attempting to load data from: data/kÿ.xlsx
+2026-05-13 12:21:19,386 [INFO] Initial Data Shape: (198, 26)
+2026-05-13 12:21:19,387 [INFO] Non-numeric 'Model' column removed.
+2026-05-13 12:21:19,388 [INFO] Starting Exploratory Data Analysis...
+2026-05-13 12:21:24,665 [INFO] EDA completed. Plots saved to disk.
+2026-05-13 12:21:24,668 [INFO] Splitting Complete: Train=158, Test=40
+2026-05-13 12:21:24,668 [INFO] Initiating Grid Search for XGBoost Optimization...
+2026-05-13 12:22:07,519 [INFO] Training finalized in 42.85 seconds.
+2026-05-13 12:22:07,519 [INFO] Best Params: {'xgb__colsample_bytree': 0.8, 'xgb__gamma': 0.1, 'xgb__learning_rate': 0.05, 'xgb__max_depth': 3, 'xgb__n_estimators': 500, 'xgb__subsample': 0.8}
+2026-05-13 12:22:07,533 [INFO] Best model weights saved to: model/kÿ\xgb_best_model_weights.pkl
+2026-05-13 12:22:07,533 [INFO] Starting model evaluation phase...

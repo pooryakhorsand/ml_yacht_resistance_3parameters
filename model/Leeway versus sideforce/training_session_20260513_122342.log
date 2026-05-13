@@ -1,0 +1,24 @@
+2026-05-13 12:23:42,654 | INFO | Leeway versus Sideforce Prediction System Initialized.
+2026-05-13 12:23:42,655 | INFO | Python Version: 3.10.0 | packaged by conda-forge | (default, Nov 20 2021, 02:18:13) [MSC v.1916 64 bit (AMD64)]
+2026-05-13 12:23:42,655 | INFO | Loading raw data from: data/Leeway versus sideforce.xlsx
+2026-05-13 12:23:43,135 | INFO | Original Dataset Shape: (44, 26)
+2026-05-13 12:23:43,136 | INFO | Removed irrelevant column: Model
+2026-05-13 12:23:43,394 | INFO | Anomaly detection complete. Shape after outlier removal: (41, 25)
+2026-05-13 12:23:43,396 | INFO | Starting Advanced EDA Phase...
+2026-05-13 12:23:49,404 | INFO | EDA completed successfully.
+2026-05-13 12:23:49,407 | INFO | Training Samples: 34 | Validation Samples: 7
+2026-05-13 12:23:49,407 | INFO | Entering Hyperparameter Tuning Phase...
+2026-05-13 12:24:40,154 | INFO | Grid Search concluded in 50.75 seconds.
+2026-05-13 12:24:40,154 | INFO | Optimal Configuration: {'xgb__colsample_bytree': 0.9, 'xgb__learning_rate': 0.01, 'xgb__max_depth': 4, 'xgb__n_estimators': 600, 'xgb__reg_alpha': 0.1, 'xgb__reg_lambda': 2, 'xgb__subsample': 0.7}
+2026-05-13 12:24:40,168 | INFO | Model serialized at: model/Leeway versus sideforce\leeway_sideforce_xgb_weights.pkl
+2026-05-13 12:24:40,168 | INFO | Initiating model evaluation metrics...
+2026-05-13 12:24:42,559 | INFO | ============================================================
+2026-05-13 12:24:42,559 | INFO | FINAL SYSTEM REPORT: LEEWAY VS SIDEFORCE
+2026-05-13 12:24:42,559 | INFO | ============================================================
+2026-05-13 12:24:42,566 | INFO | Metric MAE: 0.421708
+2026-05-13 12:24:42,566 | INFO | Metric MSE: 0.463468
+2026-05-13 12:24:42,566 | INFO | Metric RMSE: 0.680785
+2026-05-13 12:24:42,566 | INFO | Metric MAPE: 0.120491
+2026-05-13 12:24:42,566 | INFO | Metric R2: 0.702505
+2026-05-13 12:24:42,567 | INFO | Metric MedAE: 0.255838
+2026-05-13 12:24:42,567 | INFO | Metric EVS: 0.708689
